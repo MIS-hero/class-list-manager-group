@@ -5,22 +5,22 @@ names = ["Sara", "Noura", "Lama", "Reem", "Amal", "Lama"]
 
 
 # ===== Each student adds her function BELOW this line =====
-#Written by: Farah Alshammri 
+#Written by: Farah Alshammri (task1)
 def count_names(names):
   return len (names)
 
-#Written by: Aseel Aldaweesh
+#Written by: Aseel Aldaweesh (task3)
 def sort_names(names):
     return sorted(names)
 
-#Written by: Reem AlQahtani
+#Written by: Reem AlQahtani (task2)
 def search_name(names, name):
   if name in names:
     return True
   else:
     return False
 
-#Written by: Aljawharah Alammar
+#Written by: Aljawharah Alammar (task8)
 def remove_duplicates(names):
   unique_list = []
 
