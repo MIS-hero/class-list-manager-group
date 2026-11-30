@@ -20,6 +20,16 @@ def search_name(names, name):
   else:
     return False
 
+#Written by: Aljawharah Alammar
+def remove_duplicates(names):
+  unique_list = []
+
+  for name in names:
+    if name not in unique_list:
+        unique_list.append(name)
+  return unique_list
+
+
 def main(): 
   print("Welcome to the Class List Manager!") 
   print("Class list:", names) 
@@ -34,6 +44,7 @@ def main():
   print(search_name(names, "Reem"))
   print("Is Alanoud in the list?")
   print(search_name(names, "Alanoud"))
+  print("List without duplicates:", remove_duplicates(names))
         
 
 
