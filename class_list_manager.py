@@ -13,7 +13,12 @@ def count_names(names):
 def sort_names(names):
     return sorted(names)
 
-
+#Written by: Reem AlQahtani
+def search_name(names, name):
+  if name in names:
+    return True
+  else:
+    return False
 
 def main(): 
   print("Welcome to the Class List Manager!") 
@@ -23,6 +28,13 @@ def main():
   print("Number of names:" , count_names(names)) #Written by: Farah Alshammri
   
   print("Sorted names:", sort_names(names)) #Written by: Aseel Aldaweesh
+
+  # Written by Reem ALQahtani
+  print("Is Reem in the list?")
+  print(search_name(names, "Reem"))
+  print("Is Alanoud in the list?")
+  print(search_name(names, "Alanoud"))
+        
 
 
 main() 
