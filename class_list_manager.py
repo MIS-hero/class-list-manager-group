@@ -9,7 +9,9 @@ names = ["Sara", "Noura", "Lama", "Reem", "Amal", "Lama"]
 def count_names(names):
   return len (names)
 
-
+#Written by: Aseel Aldaweesh
+def sort_names(names):
+    return sorted(names)
 
 
 
@@ -20,7 +22,7 @@ def main():
   # print("Number of names:", count_names(names)) 
   print("Number of names:" , count_names(names)) #Written by: Farah Alshammri
   
-  
+  print("Sorted names:", sort_names(names)) #Written by: Aseel Aldaweesh
 
 
 main() 
